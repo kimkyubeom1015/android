@@ -1,2 +1,17 @@
 13장 오디오실습할때 안드로이드메인fest에 추가
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+
+구글맵할때 
+왼쪽맨아래 build.gradle.kts 2번째꺼 맨아래에 
+implementation("com.google.android.gms:play-services-location:17.0.0")
+implementation("com.google.android.gms:play-services-maps:17.0.0")
+추가
+
+구글매니저 사이트
+https://console.cloud.google.com/cloud-resource-manager
+구글 대시보드
+https://console.cloud.google.com/apis/dashboard
+Maps SDK for Android 사용누르기
+
+DD:D3:20:75:5A:70:5C:46:B5:69:53:94:E1:6F:15:69:D7:B1:8F:68
+AIzaSyC2Mn5skn1OuhTyIrKabYaG8VgH-ldY-Ik
