@@ -1,0 +1,2 @@
+13장 오디오실습할때 안드로이드메인fest에 추가
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
